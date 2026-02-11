@@ -1,0 +1,10 @@
+The Witcher 3: Wild Hunt|CD Projekt Red	RPG|2015|2000
+Cyberpunk 2077|CD Projekt Red|Action RPG|2020|2500
+Red Dead Redemption 2|Rockstar Games|Action-Adventure|2018|3000
+The Legend of Zelda: Breath of the Wild|Nintendo|Action-Adventure|2017|3500
+Elden Ring|FromSoftware|Action RPG|2022|4000
+Minecraft|Mojang Studios|Sandbox|2011|1500
+Grand Theft Auto V|Rockstar Games|Action-Adventure|2013|1800
+Fortnite|Epic Games|Battle Royale|2017|Бесплатно
+Call of Duty: Modern Warfare|Infinity Ward|Шутер|2019|2200
+Assassin's Creed Valhalla|Ubisoft|Action RPG|2020|2800
